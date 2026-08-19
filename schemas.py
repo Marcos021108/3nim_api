@@ -15,8 +15,9 @@ class LivrosBase(BaseModel):
     titulo: str
     autor: str
     ano_de_publicacao: int
-    preco: int
-class LivrosBase(LivrosBase):
+    preco: float
+    quantidade: int
+class LivrosCreate(LivrosBase):
     pass
 class LivrosResponse(LivrosBase):
     id: int
