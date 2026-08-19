@@ -10,3 +10,17 @@ class ProdutoResponse(ProdutoBase):
 
     class Config:
          from_attributes = True 
+
+from pydantic import BaseModel
+class LivrosBase(BaseModel):
+    titulo: str
+    autor: str
+    ano_de_publicacao: int
+    preco: int
+class LivrosBase(LivrosBase):
+    pass
+class LivrosResponse(LivrosBase):
+    id: int
+
+    class Config:
+         from_attributes = True 
